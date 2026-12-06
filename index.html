@@ -72,6 +72,15 @@ header.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,
 .nums b{display:block;font-family:"Jua",sans-serif;font-size:1.7rem;color:var(--acorn);line-height:1.2}
 .nums span{font-size:.85rem;color:var(--soft)}
 
+.hubrow{margin:0 auto .7rem;width:min(560px,92vw);text-align:right}
+.hub{display:inline-flex;align-items:center;gap:.45rem;min-height:44px;padding:.3rem 1rem .3rem .7rem;border-radius:999px;background:rgba(255,250,240,.12);border:2px solid #7f8fc9;color:#f3ecdc;font-family:"Jua",sans-serif;font-size:1rem;text-decoration:none}
+.hub:hover,.hub:focus-visible{background:var(--acorn);border-color:#ffd59a;color:#fff}
+.hub:focus-visible{outline:3px solid #ffd59a;outline-offset:2px}
+.hub svg{width:22px;height:22px;flex:none}
+footer .hubline{margin:.2rem 0 .8rem}
+footer .hubline a{display:inline-flex;align-items:center;min-height:44px;padding:0 .9rem;border-radius:999px;border:2px solid var(--line);background:var(--panel);font-family:"Jua",sans-serif;font-size:1rem;text-decoration:none;color:var(--acorn-d)}
+footer .hubline a:hover,footer .hubline a:focus-visible{background:var(--acorn);color:#fff;border-color:var(--acorn)}
+
 /* 목차 */
 nav{position:sticky;top:0;z-index:20;background:rgba(246,238,220,.96);border-bottom:2px solid var(--line);backdrop-filter:blur(4px)}
 nav .bar{max-width:1080px;margin:0 auto;display:flex;align-items:center;gap:.6rem;padding:.4rem .8rem}
@@ -206,6 +215,7 @@ footer{text-align:center;font-size:.85rem;color:var(--soft);padding:1.5rem 1rem 
 <div class="band" role="note"><span>다람 자원개발 · 도토리 정거장 · 보급선 도착까지 14일</span><span class="bcast" id="bcast" aria-live="off">알림. 오늘 견과 회의의 간식은 견과입니다. 매일 그렇습니다.</span></div>
 
 <header class="hero">
+  <p class="hubrow"><a class="hub" href="https://quinnlee2001.github.io/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2.5" width="14" height="19" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="9" r="2.6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="15.5" cy="14.5" r="1.2" fill="currentColor"/></svg>다른 이야기 보기</a></p>
   <div class="window">
     <div class="stars"></div>
     <div class="rock" aria-hidden="true"></div>
@@ -396,6 +406,7 @@ footer{text-align:center;font-size:.85rem;color:var(--soft);padding:1.5rem 1rem 
 </main>
 
 <footer>
+  <p class="hubline">다른 정거장으로: <a href="https://quinnlee2001.github.io/">다른 이야기 보기</a></p>
   <p>본 안내문은 가상의 이야기를 소개합니다. 등장하는 회사, 정거장, 종족, 인물은 지어낸 것입니다.</p>
 </footer>
 
