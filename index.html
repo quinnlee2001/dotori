@@ -213,7 +213,7 @@ footer{text-align:center;font-size:.85rem;color:var(--soft);padding:1.5rem 1rem 
 
 <header class="hero">
   <a class="hub" href="https://quinnlee2001.github.io/"><svg viewBox="0 0 20 24" aria-hidden="true"><path d="M2 23V2.5h13V23M1 23h18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"/><circle cx="11.6" cy="13" r="1.5" fill="currentColor"/></svg>다른 이야기 보기</a>
-  <div class="band" role="note"><span>다람 자원개발 · 도토리 정거장 · 보급선 도착까지 14일</span><span class="bcast" id="bcast" aria-live="off">알림. 오늘 견과 회의의 간식은 견과입니다. 매일 그렇습니다.</span></div>
+  <div class="band" role="note"><span>다람 자원개발 · 도토리 정거장 · 보급선은 14일째에</span><span class="bcast" id="bcast" aria-live="off">알림. 오늘 견과 회의의 간식은 견과입니다. 매일 그렇습니다.</span></div>
   <div class="window">
     <div class="stars"></div>
     <div class="rock" aria-hidden="true"></div>
@@ -247,7 +247,7 @@ footer{text-align:center;font-size:.85rem;color:var(--soft);padding:1.5rem 1rem 
   <h2><span class="tag">정거장</span>소행성대 끝, 도토리 <small>낡은 우주 정거장 승무원들의 시트콤</small></h2>
   <p>소행성대 끝에 다람 자원개발의 정거장이 있습니다. 회사의 정거장 가운데 가장 낡고 가장 작습니다. 이름은 <b class="w">도토리</b>입니다. 회사는 정거장마다 견과 이름을 붙이는데, 본사 사람들의 오래된 농담이라고 합니다.</p>
   <p>승무원은 스무 명입니다. 여러 나라에서 왔고, 몇은 다른 별에서 왔고, 몇은 사람이 아닙니다. 말은 모두 한국어로 합니다.</p>
-  <p>다음 보급선 <b class="w">청설모호</b>는 14일 뒤에 옵니다. 그때까지 하루에 한 교대, 교대마다 사고가 하나씩 납니다. 배관이 노래하고, 침대가 천장에 붙고, 사육실 문이 저절로 열립니다. 아침마다 정거장장이 견과 회의를 열고, 저녁마다 다들 바에 모입니다.</p>
+  <p>다음 보급선 <b class="w">청설모호</b>는 14일째에 옵니다. 그때까지 하루에 한 교대, 교대마다 사고가 하나씩 납니다. 배관이 노래하고, 침대가 천장에 붙고, 사육실 문이 저절로 열립니다. 아침마다 정거장장이 견과 회의를 열고, 저녁마다 다들 바에 모입니다.</p>
   <p>그리고 승무원 가운데 누군가는 정거장 밖과 몰래 통신하고 있습니다.</p>
   <p>당신은 이 정거장에서 몇 달째 일했습니다. 다들 당신을 별명으로 부릅니다.</p>
 
@@ -466,7 +466,7 @@ footer{text-align:center;font-size:.85rem;color:var(--soft);padding:1.5rem 1rem 
     for(var j=0;j<btns.length;j++){btns[j].setAttribute('aria-pressed',btns[j]===this?'true':'false');}
     for(var k=0;k<cards.length;k++){cards[k].hidden=!(f==='all'||cards[k].getAttribute('data-f')===f);}
   });}
-  var L=["알림. 오늘 견과 회의의 간식은 견과입니다. 매일 그렇습니다.","알림. 3번 복도가 미끄럽습니다. 농담이 아닙니다. 이번에는.","알림. 사육실 문이 열려 있습니다. 문은 원래 열리는 것입니다.","알림. 오늘 밤 바의 칵테일 이름은 아직 정해지지 않았습니다.","알림. 중력이 잠시 쉽니다. 국물은 뚜껑을 덮어 주세요.","알림. 보급선 도착까지 열나흘. 창고의 견과는 넉넉합니다."];
+  var L=["알림. 오늘 견과 회의의 간식은 견과입니다. 매일 그렇습니다.","알림. 3번 복도가 미끄럽습니다. 농담이 아닙니다. 이번에는.","알림. 사육실 문이 열려 있습니다. 문은 원래 열리는 것입니다.","알림. 오늘 밤 바의 칵테일 이름은 아직 정해지지 않았습니다.","알림. 중력이 잠시 쉽니다. 국물은 뚜껑을 덮어 주세요.","알림. 보급선 도착까지 열사흘. 창고의 견과는 넉넉합니다."];
   var bc=document.getElementById('bcast'),n=0;
   if(!(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)){setInterval(function(){n=(n+1)%L.length;bc.textContent=L[n];},5000);}
 })();
